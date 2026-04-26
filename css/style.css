@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    height: 70vh;
+    background-color: #3b5d50;
+}
+
+main {
+    width: 100%;
+    height: 200px;
+    background-color: cyan;
+}
+
+footer {
+    width: 100%;
+    height: 95vh;
+    background-color: #fff;
+}
